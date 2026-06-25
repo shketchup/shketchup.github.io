@@ -1,0 +1,156 @@
+.hidden {
+	display: none;
+}
+
+body {
+	user-select: none;
+	padding: none;
+	/*background-color: black;*/
+	background-image: radial-gradient(circle at bottom right,rgba(137, 226, 247, 1) 0%, rgba(18, 139, 232, 1) 36%, rgba(4, 58, 122, 1) 100%);
+	background-repeat: no-repeat;
+	background-size: cover;
+	height: 100vh;
+}
+
+h1 {
+	margin: 0;
+}
+
+p {
+	margin: 0;
+}
+
+.window {
+	backdrop-filter: blur(3px) brightness(150%) saturate(0.5);
+	background: #128be8;
+	background: linear-gradient(-1deg,rgba(168, 216, 255, 0.2) 46%, rgba(168, 216, 255, 0.6) 50%, rgba(168, 216, 255, 0.2) 80%);
+	position: fixed;
+	border-style: solid;
+	border-width: 1px;
+	border-radius: 5px;
+	box-shadow: 1px 1px rgba(255, 255, 255, 0.6) inset, -1px -1px rgba(255, 255, 255, 0.6) inset, 3px 3px 6px rgba(0, 0, 0, 0.3);
+
+
+	left: 0px;
+	top: 0px;
+	/*width: 33.33%;*/
+	display: grid;
+	grid-template-columns: 30px 8fr 80px;
+}
+
+.window-icon {
+	height: 26px;
+	margin: 4px;
+}
+
+.window-title {
+	font-family: Segoe Ui, sans-serif;
+	font-weight: normal;
+	font-size: 12pt;
+	text-shadow: 0 0 10px #ffffff,  0 0 10px #ffffff,  0 0 10px #ffffff;
+
+	margin-left: 5px;
+	margin-right: 0px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+.window-exit {
+	background: linear-gradient(0deg, rgba(222, 129, 115, 1) 0%, rgba(189, 72, 55, 1) 53%, rgba(222, 129, 115, 1) 59%);	border-style: solid;
+	border-width: 1px;
+	border-radius: 0px 0px 5px 5px;
+	border-color: #000000;
+	box-shadow: 1px 1px rgba(255, 255, 255, 0.7) inset, -1px -1px rgba(255, 255, 255, 0.7) inset, 1px 1px rgba(255, 255, 255, 0.7), -1px 1px rgba(255, 255, 255, 0.7);
+
+	color: white;
+	-webkit-text-stroke: 1px black;
+	font-weight: bolder;
+	font-size: 12pt;
+
+	margin-left: 0px;
+	margin-right: 10px;
+	margin-top: -1px;
+	margin-bottom: 10px;
+	float: right;
+}
+
+.window-exit:hover {
+	background: linear-gradient(0deg,rgba(242, 114, 95, 1) 0%, rgba(222, 47, 22, 1) 53%, rgba(242, 114, 95, 1) 59%);
+	box-shadow: 1px 1px rgba(255, 255, 255, 0.7) inset, -1px -1px rgba(255, 255, 255, 0.7) inset, 1px 1px rgba(255, 255, 255, 0.7), -1px 1px rgba(255, 255, 255, 0.7), 0 0 6px #DE2F16;
+}
+
+.window-inner {
+	border-style: solid;
+	border-width: 1px;
+	box-shadow: 1px 1px rgba(255, 255, 255, 0.7),  -1px -1px rgba(255, 255, 255, 0.7);
+
+	grid-column: 1 / 4;
+	margin: 7px;
+	margin-top: 0px;
+}
+
+.desktop-item {
+	font-family: Segoe Ui, sans-serif;
+	color: white;
+	-webkit-text-stroke: 0.25px #000000;
+
+	width: 4.5vw;
+	padding: 4px;
+	text-align: center;
+	line-height: 80%;
+}
+
+.desktop-icon {
+	height: auto;
+	margin: auto;
+	width: 4vw;
+}
+
+.notepad {
+	width: 33vw;
+	background: white;
+}
+
+.notepad-head {
+	font-family: Segoe Ui, sans-serif;
+	background: linear-gradient(0deg,rgba(205, 212, 223, 1) 0%, rgba(222, 231, 247, 1) 35%, rgba(212, 219, 235, 1) 62%, rgba(254, 255, 255, 1) 100%);
+	word-spacing: 5px;
+
+	padding: 0px;
+	width: 100%;
+}
+
+.notepad-body {
+	font-family: "Lucida Console";
+	margin: 4px;
+}
+
+.counter-strike {
+	width: 854px;
+	height: 480px;
+
+	background-image: url("images/counterStrikeBackground.png");
+}
+
+.counter-strike-logo {
+	padding-top: 180px;
+	padding-left: 15px;
+}
+
+.counter-strike-buttons {
+	margin-top: -10px;
+	margin-left: -15px;
+	list-style: none;
+}
+
+.counter-strike-button {
+	font-weight: bold;
+
+	color: white;
+	background: none;
+	border: none;
+}
+
+.counter-strike-button:hover {
+	color: grey;
+}
