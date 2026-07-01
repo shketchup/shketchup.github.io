@@ -154,3 +154,92 @@ p {
 .counter-strike-button:hover {
 	color: grey;
 }
+
+.steam-window {
+	background-color: #4c5945;
+	position: fixed;
+	display: grid;
+	grid-template-columns: 30px 1fr 30px;
+	width: 30vw;
+	box-shadow: 1px 1px #303a26, 1px 1px #798570 inset;
+
+	left: 0px;
+	top: 0px;
+}
+
+.steam-window-icon {
+	height: 26px;
+	margin: 4px;
+}
+
+.steam-window-title {
+	color: white;
+	font-family: Segoe Ui, sans-serif;
+	font-weight: normal;
+	font-size: 12pt;
+
+	margin-left: 5px;
+	margin-right: 0px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+.steam-window-exit {
+	margin: 5px;
+	margin-top: 7px;
+	margin-bottom: 7px;
+
+	background: #4c5945;
+	box-shadow: 1px 1px #303a26, 1px 1px #798570 inset;
+	border: none;
+
+	color: white;
+}
+
+.steam-table {
+	color: white;
+	font-family: Segoe Ui, sans-serif;
+	font-weight: normal;
+	font-size: 10pt;
+	width: 100%;
+	grid-column: 1 / 4;
+
+	margin: 10px;
+	margin-bottom: 0px;
+
+	border-width: 1px;
+	border-color: #798570;
+
+	border-spacing: 0px;
+	box-shadow: 1px 1px #303a26, 1px 1px #798570 inset;
+}
+
+.steam-table th {
+	font-weight: normal;
+	background-color: #4c5945;
+	box-shadow: 1px 1px #303a26, 1px 1px #798570 inset;
+
+	text-align: left;
+}
+
+.steam-table td {
+	background-color: #3f4638;
+}
+
+.steam-buttons {
+	margin: 10px;
+	margin-top: 0px;
+	grid-column: 1 / 4;
+	padding: 10px;
+	box-shadow: 1px 1px #303a26, 1px 1px #798570 inset;
+}
+
+.steam-button {
+	float: right;
+
+	background: #4c5945;
+	box-shadow: 1px 1px #303a26, 1px 1px #798570 inset;
+	border: none;
+
+	color: white;
+}

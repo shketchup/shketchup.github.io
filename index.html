@@ -11,7 +11,7 @@
 <div class="window internetExplorer">
 	<img class="window-icon" src="images/internetExplorer.png">
 	<h1 class="window-title">Internet Explorer</h1>
-	<button class="window-exit">X</button>
+	<button class="window-exit windowExit">X</button>
 	<div class="window-inner notepad">
 		<p>Lorem ipsum solom dolor amet. According to all known laws of aviation there is no way a bee should be able to fly. It's wings are far too small to get it's fat little body off the ground.</p>
 	</div>
@@ -20,23 +20,67 @@
 <div class="window counterStrike">
 	<img class="window-icon" src="images/counterStrike.png">
 	<h1 class="window-title">Counter-Strike</h1>
-	<button class="window-exit">X</button>
+	<button class="window-exit windowExit">X</button>
 	<div class="window-inner counter-strike">
 		<img src="images/counterStrikeLogo.png" class="counter-strike-logo">
-		<ul class="counter-strike-buttons" data-window="counterStrike">
-			<li><button class="counter-strike-button"> QUICK STATS </button></li>
-			<li><button class="counter-strike-button"> DETAILED STATS </button></li>
-			<li><button class="counter-strike-button"> MAP RANKS </button></li>
-			<li><button class="counter-strike-button"> RECENT MATCHES </button></li>
-			<li><button class="counter-strike-button"> QUIT </button></li>
+		<ul class="counter-strike-buttons">
+			<li><button class="counter-strike-button" data-window="quickStats"> QUICK STATS </button></li>
+			<li><button class="counter-strike-button" data-window="detailedStats"> DETAILED STATS </button></li>
+			<li><button class="counter-strike-button" data-window="mapRanks"> MAP RANKS </button></li>
+			<li><button class="counter-strike-button" data-window="exit"> QUIT </button></li>
 		</ul>
+	</div>
+</div>
+
+<div class="steam-window quickStats">
+	<img class="steam-window-icon" src="images/steamMonochrome.png">
+	<h1 class="steam-window-title">Quick Stats</h1>
+	<button class="steam-window-exit windowExit">X</button>
+	<table id="quickStats" class="steam-table" width="100%">
+		<tr>
+			<th>Statistic</th>
+			<th>Value</th>
+		</tr>
+	</table>
+	<div class="steam-buttons">
+		<button class="steam-button" onclick="document.location='https://leetify.com/app/profile/76561199246989700';">Leetify</button>
+	</div>
+</div>
+
+<div class="steam-window detailedStats">
+	<img class="steam-window-icon" src="images/steamMonochrome.png">
+	<h1 class="steam-window-title">Detailed Stats</h1>
+	<button class="steam-window-exit windowExit">X</button>
+	<table id="detailedStats" class="steam-table" width="100%">
+		<tr>
+			<th>Statistic</th>
+			<th>Value</th>
+		</tr>
+	</table>
+	<div class="steam-buttons">
+		<button class="steam-button" onclick="document.location='https://leetify.com/app/profile/76561199246989700';">Leetify</button>
+	</div>
+</div>
+
+<div class="steam-window mapRanks">
+	<img class="steam-window-icon" src="images/steamMonochrome.png">
+	<h1 class="steam-window-title">Map Ranks</h1>
+	<button class="steam-window-exit windowExit">X</button>
+	<table id="mapRanks" class="steam-table" width="100%">
+		<tr>
+			<th>Map</th>
+			<th>Rank</th>
+		</tr>
+	</table>
+	<div class="steam-buttons">
+		<button class="steam-button" onclick="document.location='https://leetify.com/app/profile/76561199246989700';">Leetify</button>
 	</div>
 </div>
 
 <div class="window readMe">
 	<img class="window-icon" src="images/notepad.png">
 	<h1 class="window-title">readMe.txt - Notepad</h1>
-	<button class="window-exit">X</button>
+	<button class="window-exit windowExit">X</button>
 	<div class="window-inner notepad">
 		<div class="notepad-head">
 		<p class="notepad-head">&nbsp;<u>F</u>ile&nbsp;&nbsp;&nbsp;<u>E</u>dit&nbsp;&nbsp;&nbsp;F<u>o</u>rmat&nbsp;&nbsp;&nbsp;<u>V</u>iew&nbsp;&nbsp;&nbsp;<u>H</u>elp</p>
@@ -48,12 +92,12 @@
 <div class="window credits">
 	<img class="window-icon" src="images/notepad.png">
 	<h1 class="window-title">credits.txt - Notepad</h1>
-	<button class="window-exit">X</button>
+	<button class="window-exit windowExit">X</button>
 	<div class="window-inner notepad">
 		<div class="notepad-head">
 		<p class="notepad-head">&nbsp;<u>F</u>ile&nbsp;&nbsp;&nbsp;<u>E</u>dit&nbsp;&nbsp;&nbsp;F<u>o</u>rmat&nbsp;&nbsp;&nbsp;<u>V</u>iew&nbsp;&nbsp;&nbsp;<u>H</u>elp</p>
 		</div>
-		<p class="notepad-body">Steam icon: <a href="https://www.reddit.com/user/JoelthecatYT2/">JoelthecatYT2 on Reddit</a></p>
+		<p class="notepad-body">Steam icon: <a href="https://www.reddit.com/user/JoelthecatYT2/">JoelthecatYT2 on Reddit</a><br> Counter Strike Stats: <a href="https://leetify.com">Leetify </a></p>
 	</div>
 </div>
 

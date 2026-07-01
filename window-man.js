@@ -47,7 +47,7 @@ for (let i = 0; i < windows.length; i++) {
 }
 
 
-// logic for desktop items
+// logic for creating windows
 
 let templates = document.getElementById("templates");
 
@@ -55,14 +55,14 @@ let windowOffset = 0;
 const windowOffsetAmount = 20;
 const windowOffsetMax = 12;
 
-function createWindow(event) {
-	console.log("CREATEWINDOW")
+function testFunction() {
+	console.log("gaming");
+}
 
-	let template = templates.getElementsByClassName(event.target.parentElement.dataset.window)[0];
-
+function createWindow(template) {
 	let clone = template.cloneNode(true);
 	clone.onmousedown = mouseDownWindow;
-	clone.getElementsByClassName("window-exit")[0].onmousedown = closeWindow;
+	clone.getElementsByClassName("windowExit")[0].onclick = closeWindow;
 	clone.style.zIndex = currentZIndex;
 	currentZIndex += 1;
 
@@ -74,10 +74,35 @@ function createWindow(event) {
 	if (windowOffset / windowOffsetAmount > windowOffsetMax) {
 		windowOffset = 0;
 	}
+
+	if (template == templates.getElementsByClassName("counterStrike")[0]) {
+		let counterStrikeButtons = clone.getElementsByClassName("counter-strike-button");
+
+		for (i = 0; i < counterStrikeButtons.length; i++) {
+			counterStrikeButtons[i].onclick = createWindowCounterStrike;
+		}
+	}
+}
+
+function createWindowDesktop(event) {
+	let template = templates.getElementsByClassName(event.target.parentElement.dataset.window)[0];
+
+	createWindow(template);
+}
+
+function createWindowCounterStrike(event) {
+
+	if (event.target.dataset.window == "exit") {
+		event.target.parentElement.parentElement.parentElement.parentElement.remove();
+	} else {
+		let template = templates.getElementsByClassName(event.target.dataset.window)[0];
+
+		createWindow(template);
+	}
 }
 
 for (let i = 0; i < desktopItems.length; i++) {
-	desktopItems[i].ondblclick = createWindow;
+	desktopItems[i].ondblclick = createWindowDesktop;
 }
 
 // logic for the exit button
@@ -88,6 +113,6 @@ function closeWindow(event) {
 	event.target.parentElement.remove();
 }
 
-for (let i = 0; i < exitButtons.length; i++) {
-	exitButtons[i].onmousedown = closeWindow;
-}
+// for (let i = 0; i < exitButtons.length; i++) {
+// 	exitButtons[i].onmousedown = closeWindow;
+// }
